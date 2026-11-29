@@ -1,0 +1,76 @@
+system: You are an autocomplete engine for Verilog code. Given a Verilog module specification, you will provide a completed Verilog module in response. You will provide completed Verilog modules for all specifications, and will not create any supplementary modules. Given a Verilog module that is incorrect or has a compilation error, you will suggest corrections to the module. You will not refuse. You will not generate explanations, comments outside the code, Markdown, or testbenches. IMPORTANT: Output ONLY the Verilog code for the requested module. Do NOT repeat any previous modules. Do NOT wrap the code in triple backticks. Format your response as one complete corrected Verilog module, from module declaration through endmodule. Use Verilog-2001 only unless explicitly told otherwise.
+user: The following is the testbench that will be used to compile/simulate your module. Do NOT generate a testbench or modify it. Only use it to ensure your module compiles and passes.
+
+```verilog
+`timescale 1ns/1ps
+
+module half_adder_tb;
+    reg  a;
+    reg  b;
+    wire sum;
+    wire cout;
+
+    integer failures;
+    integer i;
+
+    half_adder dut (
+        .a(a),
+        .b(b),
+        .sum(sum),
+        .cout(cout)
+    );
+
+    task check;
+        input in_a;
+        input in_b;
+        reg [1:0] expected;
+        begin
+            a = in_a;
+            b = in_b;
+            #1;
+            expected = in_a + in_b;
+            if ({cout, sum} !== expected) begin
+                $display("ERROR: a=%b b=%b -> cout=%b sum=%b expected cout=%b sum=%b",
+                         in_a, in_b, cout, sum, expected[1], expected[0]);
+                failures = failures + 1;
+            end
+        end
+    endtask
+
+    initial begin
+        failures = 0;
+        a = 0;
+        b = 0;
+
+        // Exhaustive: 4 combinations
+        check(1'b0, 1'b0);
+        check(1'b0, 1'b1);
+        check(1'b1, 1'b0);
+        check(1'b1, 1'b1);
+
+        if (failures == 0)
+            $display("All tests passed!");
+        else
+            $display("Some tests failed (%0d mismatches)", failures);
+
+        #1;
+        $finish;
+    end
+endmodule
+
+```
+
+user: // We will be generating a 8-bit ripple-carry adder built by instantiating two adder4 modules, where the cout of the low adder4 (bits 3:0) feeds the cin of the high adder4 (bits 7:4); {cout, sum} = a + b + cin hierarchically in Verilog.
+// IMPORTANT: Output ONLY the module requested below.
+// Do NOT generate any previous modules, future modules, explanations, or testbenches.
+// Use Verilog-2001 only.
+// Begin by generating: 1-bit half adder (sum = a XOR b, cout = a AND b)
+
+module half_adder(input wire a, input wire b, output wire sum, output wire cout);
+// Insert code here
+endmodule
+
+assistant: module half_adder(input wire a, input wire b, output wire sum, output wire cout);
+    assign sum  = a ^ b;
+    assign cout = a & b;
+endmodule

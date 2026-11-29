@@ -1,0 +1,21 @@
+
+11. Printing statistics.
+
+=== mux4_1 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       18 wires
+       22 wire bits
+        3 public wires
+        7 public wire bits
+        3 ports
+        7 port bits
+       16 cells
+        3   $_AND_
+        1   $_MUX_
+        5   $_NOT_
+        7   $_OR_
+
+   Estimated number of transistors:         82
+

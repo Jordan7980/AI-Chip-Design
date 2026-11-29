@@ -1,0 +1,134 @@
+{
+  "mux2_1": {
+    "best_file": "./mux_ppa_runs/mux2_1/mux2_1_best.v",
+    "best_metrics": {
+      "num_wires": 4,
+      "num_wire_bits": 4,
+      "num_public_wires": 4,
+      "num_public_wire_bits": 4,
+      "num_memories": null,
+      "num_memory_bits": null,
+      "num_processes": null,
+      "num_cells": 1,
+      "transistor_est": 12.0,
+      "area_cmos": 12.0,
+      "timing_proxy": null,
+      "power_proxy": 12.0
+    },
+    "best_iteration": 0,
+    "iterations": 10,
+    "total_time": 11.929455280303955,
+    "generation_time": 11.28366208076477,
+    "error_handling_time": 0.645789623260498
+  },
+  "mux4_1": {
+    "best_file": "./mux_ppa_runs/mux4_1/mux4_1_best.v",
+    "best_metrics": {
+      "num_wires": 4,
+      "num_wire_bits": 11,
+      "num_public_wires": 3,
+      "num_public_wire_bits": 7,
+      "num_memories": null,
+      "num_memory_bits": null,
+      "num_processes": null,
+      "num_cells": 3,
+      "transistor_est": 36.0,
+      "area_cmos": 36.0,
+      "timing_proxy": null,
+      "power_proxy": 36.0
+    },
+    "best_iteration": 0,
+    "iterations": 10,
+    "total_time": 13.229692220687866,
+    "generation_time": 12.480509281158447,
+    "error_handling_time": 0.7491788864135742
+  },
+  "mux8_1": {
+    "best_file": "./mux_ppa_runs/mux8_1/mux8_1_best.v",
+    "best_metrics": {
+      "num_wires": 5,
+      "num_wire_bits": 28,
+      "num_public_wires": 3,
+      "num_public_wire_bits": 12,
+      "num_memories": null,
+      "num_memory_bits": null,
+      "num_processes": null,
+      "num_cells": 7,
+      "transistor_est": 84.0,
+      "area_cmos": 84.0,
+      "timing_proxy": null,
+      "power_proxy": 84.0
+    },
+    "best_iteration": 1,
+    "iterations": 10,
+    "total_time": 12.205480098724365,
+    "generation_time": 11.463210105895996,
+    "error_handling_time": 0.7422664165496826
+  },
+  "mux16_1": {
+    "best_file": "./mux_ppa_runs/mux16_1/mux16_1_best.v",
+    "best_metrics": {
+      "num_wires": 6,
+      "num_wire_bits": 69,
+      "num_public_wires": 3,
+      "num_public_wire_bits": 21,
+      "num_memories": null,
+      "num_memory_bits": null,
+      "num_processes": null,
+      "num_cells": 15,
+      "transistor_est": 180.0,
+      "area_cmos": 180.0,
+      "timing_proxy": null,
+      "power_proxy": 180.0
+    },
+    "best_iteration": 0,
+    "iterations": 10,
+    "total_time": 24.933830976486206,
+    "generation_time": 24.251310110092163,
+    "error_handling_time": 0.6825160980224609
+  },
+  "mux32_1": {
+    "best_file": "./mux_ppa_runs/mux32_1/mux32_1_best.v",
+    "best_metrics": {
+      "num_wires": 8,
+      "num_wire_bits": 198,
+      "num_public_wires": 3,
+      "num_public_wire_bits": 38,
+      "num_memories": null,
+      "num_memory_bits": null,
+      "num_processes": null,
+      "num_cells": 31,
+      "transistor_est": 372.0,
+      "area_cmos": 372.0,
+      "timing_proxy": null,
+      "power_proxy": 372.0
+    },
+    "best_iteration": 0,
+    "iterations": 10,
+    "total_time": 31.514073610305786,
+    "generation_time": 30.71479105949402,
+    "error_handling_time": 0.799278736114502
+  },
+  "mux64_1": {
+    "best_file": "./mux_ppa_runs/mux64_1/mux64_1_best.v",
+    "best_metrics": {
+      "num_wires": 9,
+      "num_wire_bits": 455,
+      "num_public_wires": 3,
+      "num_public_wire_bits": 71,
+      "num_memories": null,
+      "num_memory_bits": null,
+      "num_processes": null,
+      "num_cells": 63,
+      "transistor_est": 756.0,
+      "area_cmos": 756.0,
+      "timing_proxy": null,
+      "power_proxy": 756.0
+    },
+    "best_iteration": 0,
+    "iterations": 10,
+    "total_time": 12.19563341140747,
+    "generation_time": 11.308809280395508,
+    "error_handling_time": 0.8868200778961182
+  }
+}

@@ -1,0 +1,21 @@
+
+11. Printing statistics.
+
+=== mux32_1 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      133 wires
+      224 wire bits
+        3 public wires
+       38 public wire bits
+        3 ports
+       38 port bits
+      183 cells
+       31   $_AND_
+        1   $_MUX_
+       36   $_NOT_
+      115   $_OR_
+
+   Estimated number of transistors:        960
+

@@ -1,0 +1,21 @@
+
+11. Printing statistics.
+
+=== mux8_1 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       37 wires
+       52 wire bits
+        3 public wires
+       12 public wire bits
+        3 ports
+       12 port bits
+       41 cells
+        7   $_AND_
+        1   $_MUX_
+       10   $_NOT_
+       23   $_OR_
+
+   Estimated number of transistors:        212
+

@@ -1,0 +1,14 @@
+MISSING TOGGLES (bit numbers are LSB = 0):
+  adder8_tb.dut.u_hi.fa1.c1: never 0->1 on bit(s) 0; never 1->0 on bit(s) 0
+  adder8_tb.dut.u_hi.fa1.ha0.cout: never 0->1 on bit(s) 0; never 1->0 on bit(s) 0
+  adder8_tb.dut.u_hi.fa3.c1: never 0->1 on bit(s) 0; never 1->0 on bit(s) 0
+  adder8_tb.dut.u_hi.fa3.ha0.cout: never 0->1 on bit(s) 0; never 1->0 on bit(s) 0
+
+MISSED LOGIC COMBINATIONS (L/R = left/right operand of the operator,
+e.g. L/R = 11 means both operands were 1 at the same time, '-' = don't care):
+  adder8_tb.dut.u_hi.fa1 line 24: assign cout = c1 | c2 -> never saw L/R = 1-
+  adder8_tb.dut.u_hi.fa1.ha0 line 2: assign sum = a ^ b -> never saw L/R = 11
+  adder8_tb.dut.u_hi.fa1.ha0 line 3: assign cout = a & b -> never saw L/R = 11
+  adder8_tb.dut.u_hi.fa3 line 24: assign cout = c1 | c2 -> never saw L/R = 1-
+  adder8_tb.dut.u_hi.fa3.ha0 line 2: assign sum = a ^ b -> never saw L/R = 11
+  adder8_tb.dut.u_hi.fa3.ha0 line 3: assign cout = a & b -> never saw L/R = 11

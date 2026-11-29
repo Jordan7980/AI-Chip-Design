@@ -1,0 +1,4 @@
+VCD info: dumpfile /content/coverage_runs/adder8/iter_00_Baseline/adder8_raw.vcd opened for output.
+All tests passed!
+/content/coverage_runs/adder8/iter_00_Baseline/tb.v:58: $finish called at 6000 (1ps)
+
