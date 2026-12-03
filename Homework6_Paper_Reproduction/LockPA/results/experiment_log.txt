@@ -1,0 +1,62 @@
+bench  scheme  k  gates_orig  gates_locked  area_overhead_pct  equivalent  OER_wrong_key  HD_wrong_key
+ c432     rll 32         171           203          18.713450        True       0.936493      0.355577
+ c432     fll 32         171           203          18.713450        True       0.995407      0.471712
+ c432 sarlock 32         171           284          66.081871        True       0.000000      0.000000
+ c432 sfll-hd 32         171           626         266.081871        True       0.000000      0.000000
+ c499     rll 32         174           206          18.390805        True       1.000000      0.145769
+ c499     fll 32         174           206          18.390805        True       0.991257      0.288851
+ c499 sarlock 32         174           287          64.942529        True       0.000000      0.000000
+ c499 sfll-hd 32         174           629         261.494253        True       0.000000      0.000000
+ c880     rll 32         323           355           9.907121        True       0.988373      0.153678
+ c880     fll 32         323           355           9.907121        True       0.938568      0.130713
+ c880 sarlock 32         323           436          34.984520        True       0.000000      0.000000
+ c880 sfll-hd 32         323           778         140.866873        True       0.000000      0.000000
+c1355     rll 32         518           550           6.177606        True       1.000000      0.207787
+c1355     fll 32         518           550           6.177606        True       0.930801      0.265710
+c1355 sarlock 32         518           631          21.814672        True       0.000000      0.000000
+c1355 sfll-hd 32         518           973          87.837838        True       0.000000      0.000000
+c1908     rll 32         479           511           6.680585        True       0.999992      0.234721
+c1908     fll 32         479           511           6.680585        True       0.999886      0.227642
+c1908 sarlock 32         479           592          23.590814        True       0.000000      0.000000
+c1908 sfll-hd 32         479           934          94.989562        True       0.000000      0.000000
+traces               250    500    1000   2000   4000
+model      scheme                                    
+functional sarlock  0.531  0.531  0.531  0.531  0.531
+           sfll-hd  0.531  0.539  0.539  0.539  0.539
+tfo        fll      0.492  0.484  0.487  0.445  0.451
+           rll      0.654  0.708  0.740  0.734  0.760
+           sarlock  0.547  0.570  0.599  0.682  0.745
+           sfll-hd  0.508  0.529  0.635  0.690  0.781
+noise      0.0    0.5    1.0    2.0    4.0
+scheme                                    
+fll      0.516  0.500  0.484  0.492  0.492
+rll      0.750  0.750  0.750  0.742  0.680
+sarlock  0.641  0.617  0.562  0.578  0.586
+sfll-hd  0.719  0.602  0.484  0.492  0.547
+k          16     32     64
+scheme                     
+fll     0.453  0.516  0.484
+rll     0.750  0.750  0.676
+bench  scheme  k          eps                       eps_source  eps_simulated_max  mi_bound_bits_per_trace  traces_needed_per_bit  sat_iterations_approx
+ c432     rll 32 1.000000e+00 simulated (median over key bits)                1.0             1.000000e+00           5.000000e-01           1.000000e+00
+ c432     fll 32 1.000000e+00 simulated (median over key bits)                1.0             1.000000e+00           5.000000e-01           1.000000e+00
+ c432 sarlock 32 2.328306e-10                         analytic                0.0             4.656613e-10           2.147484e+09           4.294967e+09
+ c432 sfll-hd 32 2.309680e-07                         analytic                0.0             4.619360e-07           2.164802e+06           4.329604e+06
+ c880     rll 32 1.000000e+00 simulated (median over key bits)                1.0             1.000000e+00           5.000000e-01           1.000000e+00
+ c880     fll 32 1.000000e+00 simulated (median over key bits)                1.0             1.000000e+00           5.000000e-01           1.000000e+00
+ c880 sarlock 32 2.328306e-10                         analytic                0.0             4.656613e-10           2.147484e+09           4.294967e+09
+ c880 sfll-hd 32 2.309680e-07                         analytic                0.0             4.619360e-07           2.164802e+06           4.329604e+06
+c1355     rll 32 1.000000e+00 simulated (median over key bits)                1.0             1.000000e+00           5.000000e-01           1.000000e+00
+c1355     fll 32 1.000000e+00 simulated (median over key bits)                1.0             1.000000e+00           5.000000e-01           1.000000e+00
+c1355 sarlock 32 2.328306e-10                         analytic                0.0             4.656613e-10           2.147484e+09           4.294967e+09
+c1355 sfll-hd 32 2.309680e-07                         analytic                0.0             4.619360e-07           2.164802e+06           4.329604e+06
+dist       cpa    mia
+scheme               
+fll      0.422  0.422
+rll      0.633  0.625
+sarlock  0.617  0.695
+sfll-hd  0.672  0.758
+
+# NOTE: E5 above was produced with the first eps definition (any functional net),
+# which saturates at 1.0 for RLL/FLL. E5 was re-run with eps = output sensitisation;
+# see results/E5_provable_bound.csv and docs/AGENT_LOG.md item 16.
