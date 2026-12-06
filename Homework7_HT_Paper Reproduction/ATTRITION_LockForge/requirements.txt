@@ -1,0 +1,10 @@
+# Core (required) -- CPU only, no GPU needed
+numpy>=1.23
+
+# Benchmark preparation (converts bundled ISCAS Verilog -> .bench).
+# Only needed once, to (re)generate benchmarks/*.bench.
+circuitgraph>=0.2
+
+# Optional: plots in the CLI (history) and the demo notebook.
+matplotlib>=3.5
+pandas>=1.4

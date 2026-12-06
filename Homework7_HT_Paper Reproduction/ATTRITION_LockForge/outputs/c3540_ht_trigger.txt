@@ -1,0 +1,17 @@
+# ATTRITION Trojan trigger for benchmarks/c3540.bench
+# trigger fires (=1) only when ALL literals hold:
+n_451 == 0
+n_224 == 0
+n_345 == 1
+n_447 == 0
+n_280 == 0
+n_822 == 1
+n_455 == 0
+n_250 == 0
+n_251 == 0
+n_277 == 0
+n_793 == 0
+n_262 == 0
+
+# empirical activation probability ~ 1.250e-04
+# payload: N1713 = XOR(original, TROJ_TRIGGER)
